@@ -1,0 +1,20 @@
+[project]
+name = "re-optimization-sim"
+version = "0.1.0"
+description = "Discrete-event simulation of residential real-estate buyer strategies."
+requires-python = ">=3.11"
+dependencies = [
+  "numpy",
+  "scipy",
+  "pandas",
+  "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
